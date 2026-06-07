@@ -1,4 +1,4 @@
-// Generated from expr/grammar/ExprLexer.g4 by ANTLR 4.13.1
+// Generated from ExprLexer.g4 by ANTLR 4.13.1
 package expr.grammar;
 import org.antlr.v4.runtime.Lexer;
 import org.antlr.v4.runtime.CharStream;

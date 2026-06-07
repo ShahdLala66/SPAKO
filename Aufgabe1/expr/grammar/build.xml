@@ -7,17 +7,19 @@
 
     <target name="jar" depends="compile">
         <jar destfile="${grammar}.jar">
+            <fileset dir="../.." includes="expr/*.class"/>
             <fileset dir="../.." includes="expr/grammar/*.class"/>
             <zipfileset includes="**/*.class" src="${antlr}"/>
         </jar>
     </target>
 
     <target name="compile" depends="generate">
-        <javac debug="on" srcdir="." destdir="../.." sourcepath=""
+        <javac debug="on" srcdir=".." destdir="../.." sourcepath=""
                listfiles="true" includeantruntime="false">
             <classpath>
                <pathelement location="${antlr}"/>
             </classpath>
+            <include name="**/ExprTokenizer.java"/>
             <include name="${grammar}*.java"/>
         </javac>
     </target>
